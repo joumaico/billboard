@@ -1,13 +1,13 @@
 # Billboard's Historical Ranking
 
-## Top 500 [2000-01-08 - 2026-12-19]
+## Top 500 [2000-01-08 - 2026-12-26]
 
 | Rank |                     Title                     |                                  Artist                                  |   Entry    | Score |
 | :--: | :-------------------------------------------: | :----------------------------------------------------------------------: | :--------: | :---: |
 |  1   |                  Lose Control                 |                               Teddy Swims                                | 2023-08-26 |  9321 |
 |  2   |                Blinding Lights                |                                The Weeknd                                | 2019-12-14 |  8089 |
 |  3   |                Beautiful Things               |                               Benson Boone                               | 2024-02-03 |  7963 |
-|  4   |        All I Want For Christmas Is You        |                               Mariah Carey                               | 2000-01-08 |  7391 |
+|  4   |        All I Want For Christmas Is You        |                               Mariah Carey                               | 2000-01-08 |  7491 |
 |  5   |               A Bar Song (Tipsy)              |                                Shaboozey                                 | 2024-04-27 |  7306 |
 |  6   |                   Heat Waves                  |                              Glass Animals                               | 2021-01-16 |  7193 |
 |  7   |                   Levitating                  |                                 Dua Lipa                                 | 2020-10-17 |  6706 |
@@ -18,44 +18,44 @@
 |  12  |                      Stay                     |                      The Kid LAROI & Justin Bieber                       | 2021-07-24 |  5864 |
 |  13  |                Save Your Tears                |                        The Weeknd & Ariana Grande                        | 2020-04-04 |  5811 |
 |  14  |                    Espresso                   |                            Sabrina Carpenter                             | 2024-04-27 |  5792 |
-|  15  |                Die With A Smile               |                          Lady Gaga & Bruno Mars                          | 2024-08-31 |  5696 |
-|  16  |                     Snooze                    |                                   SZA                                    | 2022-12-24 |  5672 |
-|  17  |                    Circles                    |                               Post Malone                                | 2019-09-14 |  5625 |
-|  18  |       Rockin' Around The Christmas Tree       |                                Brenda Lee                                | 2014-01-04 |  5622 |
+|  15  |       Rockin' Around The Christmas Tree       |                                Brenda Lee                                | 2014-01-04 |  5719 |
+|  16  |                Die With A Smile               |                          Lady Gaga & Bruno Mars                          | 2024-08-31 |  5696 |
+|  17  |                     Snooze                    |                                   SZA                                    | 2022-12-24 |  5672 |
+|  18  |                    Circles                    |                               Post Malone                                | 2019-09-14 |  5625 |
 |  19  |                 Choosin' Texas                |                               Ella Langley                               | 2025-11-01 |  5594 |
 |  20  |                   As It Was                   |                               Harry Styles                               | 2022-04-16 |  5586 |
 |  21  |                   Last Night                  |                              Morgan Wallen                               | 2023-02-11 |  5554 |
 |  22  |                   I'm Yours                   |                                Jason Mraz                                | 2008-05-03 |  5433 |
 |  23  |               Party Rock Anthem               |                LMFAO Featuring Lauren Bennett & GoonRock                 | 2011-02-12 |  5351 |
 |  24  |                  Shape Of You                 |                                Ed Sheeran                                | 2017-01-28 |  5197 |
-|  25  |                   Man I Need                  |                               Olivia Dean                                | 2025-09-06 |  5137 |
-|  26  |                 Counting Stars                |                               OneRepublic                                | 2013-07-06 |  5079 |
-|  27  |                Jingle Bell Rock               |                               Bobby Helms                                | 2016-01-09 |  5071 |
-|  28  |                   You Proof                   |                              Morgan Wallen                               | 2022-05-28 |  5033 |
-|  29  |                   Bad Habits                  |                                Ed Sheeran                                | 2021-07-10 |  4963 |
-|  29  |                  Uptown Funk!                 |                     Mark Ronson Featuring Bruno Mars                     | 2014-11-29 |  4963 |
-|  30  |              Rolling In The Deep              |                                  Adele                                   | 2010-12-25 |  4958 |
-|  31  |                 Last Christmas                |                                  Wham!                                   | 2017-01-07 |  4936 |
+|  25  |                Jingle Bell Rock               |                               Bobby Helms                                | 2016-01-09 |  5170 |
+|  26  |                   Man I Need                  |                               Olivia Dean                                | 2025-09-06 |  5137 |
+|  27  |                 Counting Stars                |                               OneRepublic                                | 2013-07-06 |  5079 |
+|  28  |                 Last Christmas                |                                  Wham!                                   | 2017-01-07 |  5034 |
+|  29  |                   You Proof                   |                              Morgan Wallen                               | 2022-05-28 |  5033 |
+|  30  |                   Bad Habits                  |                                Ed Sheeran                                | 2021-07-10 |  4963 |
+|  30  |                  Uptown Funk!                 |                     Mark Ronson Featuring Bruno Mars                     | 2014-11-29 |  4963 |
+|  31  |              Rolling In The Deep              |                                  Adele                                   | 2010-12-25 |  4958 |
 |  32  |                    Flowers                    |                               Miley Cyrus                                | 2023-01-28 |  4927 |
 |  33  |                    Fast Car                   |                                Luke Combs                                | 2023-04-08 |  4910 |
 |  34  | Sunflower (Spider-Man: Into The Spider-Verse) |                          Post Malone & Swae Lee                          | 2018-11-03 |  4860 |
 |  35  |                 Pink Pony Club                |                              Chappell Roan                               | 2024-06-29 |  4848 |
 |  36  |                     I Hope                    |                   Gabby Barrett Featuring Charlie Puth                   | 2020-01-11 |  4841 |
-|  37  |                  Cruel Summer                 |                               Taylor Swift                               | 2019-09-07 |  4745 |
-|  38  |                    Perfect                    |                                Ed Sheeran                                | 2017-03-25 |  4718 |
-|  39  |                   Anti-Hero                   |                               Taylor Swift                               | 2022-11-05 |  4694 |
-|  40  |            Something In The Orange            |                                Zach Bryan                                | 2022-05-07 |  4680 |
-|  41  |                  Not Like Us                  |                              Kendrick Lamar                              | 2024-05-18 |  4676 |
-|  41  |          Somebody That I Used To Know         |                          Gotye Featuring Kimbra                          | 2012-01-21 |  4676 |
-|  42  |    It's The Most Wonderful Time Of The Year   |                              Andy Williams                               | 2017-01-07 |  4675 |
+|  37  |    It's The Most Wonderful Time Of The Year   |                              Andy Williams                               | 2017-01-07 |  4770 |
+|  38  |                  Cruel Summer                 |                               Taylor Swift                               | 2019-09-07 |  4745 |
+|  39  |                    Perfect                    |                                Ed Sheeran                                | 2017-03-25 |  4718 |
+|  40  |                   Anti-Hero                   |                               Taylor Swift                               | 2022-11-05 |  4694 |
+|  41  |            Something In The Orange            |                                Zach Bryan                                | 2022-05-07 |  4680 |
+|  42  |                  Not Like Us                  |                              Kendrick Lamar                              | 2024-05-18 |  4676 |
+|  42  |          Somebody That I Used To Know         |                          Gotye Featuring Kimbra                          | 2012-01-21 |  4676 |
 |  43  |                 Girls Like You                |                        Maroon 5 Featuring Cardi B                        | 2018-06-09 |  4643 |
 |  44  |                I Gotta Feeling                |                           The Black Eyed Peas                            | 2009-06-27 |  4633 |
-|  45  |                   Without Me                  |                                  Halsey                                  | 2018-10-20 |  4615 |
-|  46  |                  Need You Now                 |                             Lady Antebellum                              | 2009-08-29 |  4614 |
-|  47  |                Before He Cheats               |                             Carrie Underwood                             | 2006-09-16 |  4613 |
-|  47  |                   Dark Horse                  |                       Katy Perry Featuring Juicy J                       | 2013-10-05 |  4613 |
-|  48  |                     Closer                    |                    The Chainsmokers Featuring Halsey                     | 2016-08-20 |  4581 |
-|  49  |            A Holly Jolly Christmas            |                                Burl Ives                                 | 2017-01-07 |  4539 |
+|  45  |            A Holly Jolly Christmas            |                                Burl Ives                                 | 2017-01-07 |  4628 |
+|  46  |                   Without Me                  |                                  Halsey                                  | 2018-10-20 |  4615 |
+|  47  |                  Need You Now                 |                             Lady Antebellum                              | 2009-08-29 |  4614 |
+|  48  |                Before He Cheats               |                             Carrie Underwood                             | 2006-09-16 |  4613 |
+|  48  |                   Dark Horse                  |                       Katy Perry Featuring Juicy J                       | 2013-10-05 |  4613 |
+|  49  |                     Closer                    |                    The Chainsmokers Featuring Halsey                     | 2016-08-20 |  4581 |
 |  50  |             I Remember Everything             |                   Zach Bryan Featuring Kacey Musgraves                   | 2023-09-09 |  4531 |
 |  51  |                   Kill Bill                   |                                   SZA                                    | 2022-12-24 |  4506 |
 |  52  |               Someone You Loved               |                              Lewis Capaldi                               | 2019-05-25 |  4500 |
@@ -71,13 +71,13 @@
 |  62  |                     Ho Hey                    |                              The Lumineers                               | 2012-06-23 |  4343 |
 |  63  |                    Bad Guy                    |                              Billie Eilish                               | 2019-04-13 |  4342 |
 |  64  |                    Shivers                    |                                Ed Sheeran                                | 2021-09-25 |  4332 |
-|  65  |                     Golden                    |                   HUNTR/X: EJAE, Audrey Nuna & REI AMI                   | 2025-07-19 |  4310 |
-|  65  |              Hanging By A Moment              |                                Lifehouse                                 | 2001-02-10 |  4310 |
-|  66  |                   All Of Me                   |                               John Legend                                | 2013-09-21 |  4285 |
-|  67  |            Can't Stop The Feeling!            |                            Justin Timberlake                             | 2016-05-28 |  4277 |
-|  68  |                  Wake Me Up!                  |                                  Avicii                                  | 2013-07-13 |  4265 |
-|  69  |                    Go Crazy                   |                         Chris Brown & Young Thug                         | 2020-05-23 |  4246 |
-|  70  |  The Christmas Song (Merry Christmas To You)  |                             Nat "King" Cole                              | 2014-01-04 |  4222 |
+|  65  |  The Christmas Song (Merry Christmas To You)  |                             Nat "King" Cole                              | 2014-01-04 |  4314 |
+|  66  |                     Golden                    |                   HUNTR/X: EJAE, Audrey Nuna & REI AMI                   | 2025-07-19 |  4310 |
+|  66  |              Hanging By A Moment              |                                Lifehouse                                 | 2001-02-10 |  4310 |
+|  67  |                   All Of Me                   |                               John Legend                                | 2013-09-21 |  4285 |
+|  68  |            Can't Stop The Feeling!            |                            Justin Timberlake                             | 2016-05-28 |  4277 |
+|  69  |                  Wake Me Up!                  |                                  Avicii                                  | 2013-07-13 |  4265 |
+|  70  |                    Go Crazy                   |                         Chris Brown & Young Thug                         | 2020-05-23 |  4246 |
 |  71  |               That's What I Like              |                                Bruno Mars                                | 2016-12-10 |  4219 |
 |  72  |                Don't Start Now                |                                 Dua Lipa                                 | 2019-11-16 |  4216 |
 |  73  |                     Luther                    |                           Kendrick Lamar & SZA                           | 2024-12-07 |  4211 |
@@ -132,23 +132,23 @@
 | 117  |                   Calm Down                   |                           Rema & Selena Gomez                            | 2022-09-17 |  3855 |
 | 118  |                 Blurred Lines                 |                  Robin Thicke Featuring T.I. + Pharrell                  | 2013-05-04 |  3850 |
 | 119  |                    Dynamite                   |                                Taio Cruz                                 | 2010-06-19 |  3845 |
-| 120  |             F**k You! (Forget You)            |                               CeeLo Green                                | 2010-09-11 |  3824 |
-| 121  |                  Thrift Shop                  |                  Macklemore & Ryan Lewis Featuring Wanz                  | 2012-09-15 |  3823 |
-| 122  |                  Need To Know                 |                                 Doja Cat                                 | 2021-06-26 |  3818 |
-| 123  |                 Cheap Thrills                 |                         Sia Featuring Sean Paul                          | 2016-03-05 |  3817 |
-| 124  |                     Be Her                    |                               Ella Langley                               | 2026-02-28 |  3801 |
-| 125  |                I'm Good (Blue)                |                        David Guetta & Bebe Rexha                         | 2022-09-10 |  3796 |
-| 126  |                Back To Friends                |                                  sombr                                   | 2025-04-12 |  3785 |
-| 127  |                  Use Somebody                 |                              Kings Of Leon                               | 2008-10-11 |  3782 |
-| 128  |               Give Me Everything              |                Pitbull Featuring Ne-Yo, Afrojack & Nayer                 | 2011-04-16 |  3779 |
-| 129  |                      Wow.                     |                               Post Malone                                | 2019-01-05 |  3767 |
-| 130  |                   Apologize                   |                     Timbaland Featuring OneRepublic                      | 2007-04-21 |  3741 |
-| 131  |                 Feliz Navidad                 |                              Jose Feliciano                              | 2017-01-07 |  3738 |
-| 132  |                 Industry Baby                 |                         Lil Nas X & Jack Harlow                          | 2021-08-07 |  3733 |
-| 133  |                   Wildflower                  |                              Billie Eilish                               | 2024-06-01 |  3726 |
-| 134  |                  Stressed Out                 |                            Twenty One Pilots                             | 2015-05-16 |  3722 |
-| 135  |                  Kiss Me More                 |                          Doja Cat Featuring SZA                          | 2021-04-24 |  3719 |
-| 136  |     Let It Snow! Let It Snow! Let It Snow!    |                               Dean Martin                                | 2018-12-15 |  3705 |
+| 120  |                     Be Her                    |                               Ella Langley                               | 2026-02-28 |  3844 |
+| 121  |                 Feliz Navidad                 |                              Jose Feliciano                              | 2017-01-07 |  3829 |
+| 122  |             F**k You! (Forget You)            |                               CeeLo Green                                | 2010-09-11 |  3824 |
+| 123  |                  Thrift Shop                  |                  Macklemore & Ryan Lewis Featuring Wanz                  | 2012-09-15 |  3823 |
+| 124  |                  Need To Know                 |                                 Doja Cat                                 | 2021-06-26 |  3818 |
+| 125  |                 Cheap Thrills                 |                         Sia Featuring Sean Paul                          | 2016-03-05 |  3817 |
+| 126  |                I'm Good (Blue)                |                        David Guetta & Bebe Rexha                         | 2022-09-10 |  3796 |
+| 127  |     Let It Snow! Let It Snow! Let It Snow!    |                               Dean Martin                                | 2018-12-15 |  3795 |
+| 128  |                Back To Friends                |                                  sombr                                   | 2025-04-12 |  3785 |
+| 129  |                  Use Somebody                 |                              Kings Of Leon                               | 2008-10-11 |  3782 |
+| 130  |               Give Me Everything              |                Pitbull Featuring Ne-Yo, Afrojack & Nayer                 | 2011-04-16 |  3779 |
+| 131  |                      Wow.                     |                               Post Malone                                | 2019-01-05 |  3767 |
+| 132  |                   Apologize                   |                     Timbaland Featuring OneRepublic                      | 2007-04-21 |  3741 |
+| 133  |                 Industry Baby                 |                         Lil Nas X & Jack Harlow                          | 2021-08-07 |  3733 |
+| 134  |                   Wildflower                  |                              Billie Eilish                               | 2024-06-01 |  3726 |
+| 135  |                  Stressed Out                 |                            Twenty One Pilots                             | 2015-05-16 |  3722 |
+| 136  |                  Kiss Me More                 |                          Doja Cat Featuring SZA                          | 2021-04-24 |  3719 |
 | 137  |                      Talk                     |                                  Khalid                                  | 2019-02-23 |  3703 |
 | 138  |               How To Save A Life              |                                 The Fray                                 | 2006-04-15 |  3701 |
 | 138  |               Since U Been Gone               |                              Kelly Clarkson                              | 2004-12-18 |  3701 |
@@ -176,22 +176,22 @@
 | 158  |                   Youngblood                  |                           5 Seconds Of Summer                            | 2018-06-16 |  3552 |
 | 159  |            Dancing With A Stranger            |                           Sam Smith & Normani                            | 2019-01-26 |  3547 |
 | 159  |               We Belong Together              |                               Mariah Carey                               | 2005-04-16 |  3547 |
-| 160  |                Congratulations                |                       Post Malone Featuring Quavo                        | 2016-12-31 |  3539 |
-| 161  |                     Havana                    |                   Camila Cabello Featuring Young Thug                    | 2017-08-26 |  3533 |
-| 162  |                   Love Lies                   |                             Khalid & Normani                             | 2018-03-03 |  3529 |
-| 163  |                 If I Die Young                |                              The Band Perry                              | 2010-07-24 |  3528 |
-| 164  |                     Sorry                     |                              Justin Bieber                               | 2015-11-14 |  3524 |
-| 165  |                 Love Somebody                 |                              Morgan Wallen                               | 2024-11-02 |  3521 |
-| 166  |              Wherever You Will Go             |                               The Calling                                | 2001-11-10 |  3513 |
-| 167  |                    Memories                   |                                 Maroon 5                                 | 2019-10-05 |  3511 |
-| 168  |                  I Wanna Know                 |                                   Joe                                    | 2000-01-08 |  3504 |
-| 169  |                 For The Night                 |                  Pop Smoke Featuring Lil Baby & DaBaby                   | 2020-07-18 |  3503 |
-| 170  |                   Fancy Like                  |                               Walker Hayes                               | 2021-07-03 |  3501 |
-| 171  |              Say You Won't Let Go             |                               James Arthur                               | 2016-11-12 |  3489 |
-| 172  |               Can't Feel My Face              |                                The Weeknd                                | 2015-06-27 |  3478 |
-| 173  |                    Someday                    |                                Nickelback                                | 2003-08-23 |  3464 |
-| 173  |                     Sugar                     |                                 Maroon 5                                 | 2015-01-31 |  3464 |
-| 174  |                  Sleigh Ride                  |                               The Ronettes                               | 2018-12-22 |  3453 |
+| 160  |                  Sleigh Ride                  |                               The Ronettes                               | 2018-12-22 |  3546 |
+| 161  |                Congratulations                |                       Post Malone Featuring Quavo                        | 2016-12-31 |  3539 |
+| 162  |                     Havana                    |                   Camila Cabello Featuring Young Thug                    | 2017-08-26 |  3533 |
+| 163  |                   Love Lies                   |                             Khalid & Normani                             | 2018-03-03 |  3529 |
+| 164  |                 If I Die Young                |                              The Band Perry                              | 2010-07-24 |  3528 |
+| 165  |                     Sorry                     |                              Justin Bieber                               | 2015-11-14 |  3524 |
+| 166  |                 Love Somebody                 |                              Morgan Wallen                               | 2024-11-02 |  3521 |
+| 167  |              Wherever You Will Go             |                               The Calling                                | 2001-11-10 |  3513 |
+| 168  |                    Memories                   |                                 Maroon 5                                 | 2019-10-05 |  3511 |
+| 169  |                  I Wanna Know                 |                                   Joe                                    | 2000-01-08 |  3504 |
+| 170  |                 For The Night                 |                  Pop Smoke Featuring Lil Baby & DaBaby                   | 2020-07-18 |  3503 |
+| 171  |                   Fancy Like                  |                               Walker Hayes                               | 2021-07-03 |  3501 |
+| 172  |              Say You Won't Let Go             |                               James Arthur                               | 2016-11-12 |  3489 |
+| 173  |               Can't Feel My Face              |                                The Weeknd                                | 2015-06-27 |  3478 |
+| 174  |                    Someday                    |                                Nickelback                                | 2003-08-23 |  3464 |
+| 174  |                     Sugar                     |                                 Maroon 5                                 | 2015-01-31 |  3464 |
 | 175  |               Sexy And I Know It              |                                  LMFAO                                   | 2011-09-17 |  3447 |
 | 176  |                     No One                    |                               Alicia Keys                                | 2007-09-22 |  3446 |
 | 177  |                   This Love                   |                                 Maroon 5                                 | 2004-02-14 |  3442 |
@@ -201,28 +201,28 @@
 | 181  |               If I Ain't Got You              |                               Alicia Keys                                | 2004-03-06 |  3424 |
 | 182  |                   Sure Thing                  |                                  Miguel                                  | 2011-03-26 |  3410 |
 | 183  |                   Chandelier                  |                                   Sia                                    | 2014-05-24 |  3405 |
-| 184  |                 Before You Go                 |                              Lewis Capaldi                               | 2020-02-08 |  3400 |
-| 185  |                It's Been Awhile               |                                  Staind                                  | 2001-04-14 |  3392 |
-| 186  |                      Low                      |                        Flo Rida Featuring T-Pain                         | 2007-11-10 |  3390 |
-| 187  |                    Thunder                    |                             Imagine Dragons                              | 2017-05-20 |  3383 |
-| 188  |                 When I'm Gone                 |                               3 Doors Down                               | 2002-11-23 |  3380 |
-| 189  |                    Heathens                   |                            Twenty One Pilots                             | 2016-07-09 |  3371 |
-| 189  |               Thats What I Want               |                                Lil Nas X                                 | 2021-10-02 |  3371 |
-| 190  |                    Shallow                    |                        Lady Gaga & Bradley Cooper                        | 2018-10-13 |  3358 |
-| 191  |                 Beverly Hills                 |                                  Weezer                                  | 2005-04-16 |  3357 |
-| 192  |             Body Like A Back Road             |                                 Sam Hunt                                 | 2017-02-18 |  3348 |
-| 193  |                  Lovin On Me                  |                               Jack Harlow                                | 2023-11-25 |  3344 |
-| 194  |                      679                      |                      Fetty Wap Featuring Remy Boyz                       | 2015-07-18 |  3338 |
-| 194  |                    Get Low                    |          Lil Jon & The East Side Boyz Featuring Ying Yang Twins          | 2003-05-03 |  3338 |
-| 195  |                The Way You Move               |                      OutKast Featuring Sleepy Brown                      | 2003-09-27 |  3335 |
-| 196  |                About Damn Time                |                                  Lizzo                                   | 2022-04-30 |  3334 |
-| 197  |                   Stargazing                  |                               Myles Smith                                | 2024-05-25 |  3331 |
-| 198  |                    The Box                    |                               Roddy Ricch                                | 2019-12-21 |  3328 |
-| 199  |                    Mirrors                    |                            Justin Timberlake                             | 2013-03-02 |  3318 |
-| 200  |                 One More Night                |                                 Maroon 5                                 | 2012-07-07 |  3314 |
-| 200  |               She Will Be Loved               |                                 Maroon 5                                 | 2004-07-24 |  3314 |
-| 200  |                  We Are Young                 |                       fun. Featuring Janelle Monae                       | 2011-12-24 |  3314 |
-| 201  |              Underneath The Tree              |                              Kelly Clarkson                              | 2013-12-21 |  3309 |
+| 184  |              Underneath The Tree              |                              Kelly Clarkson                              | 2013-12-21 |  3403 |
+| 185  |                 Before You Go                 |                              Lewis Capaldi                               | 2020-02-08 |  3400 |
+| 186  |                It's Been Awhile               |                                  Staind                                  | 2001-04-14 |  3392 |
+| 187  |                      Low                      |                        Flo Rida Featuring T-Pain                         | 2007-11-10 |  3390 |
+| 188  |                    Thunder                    |                             Imagine Dragons                              | 2017-05-20 |  3383 |
+| 189  |                 When I'm Gone                 |                               3 Doors Down                               | 2002-11-23 |  3380 |
+| 190  |                    Heathens                   |                            Twenty One Pilots                             | 2016-07-09 |  3371 |
+| 190  |               Thats What I Want               |                                Lil Nas X                                 | 2021-10-02 |  3371 |
+| 191  |                    Shallow                    |                        Lady Gaga & Bradley Cooper                        | 2018-10-13 |  3358 |
+| 192  |                 Beverly Hills                 |                                  Weezer                                  | 2005-04-16 |  3357 |
+| 193  |             Body Like A Back Road             |                                 Sam Hunt                                 | 2017-02-18 |  3348 |
+| 194  |                  Lovin On Me                  |                               Jack Harlow                                | 2023-11-25 |  3344 |
+| 195  |                      679                      |                      Fetty Wap Featuring Remy Boyz                       | 2015-07-18 |  3338 |
+| 195  |                    Get Low                    |          Lil Jon & The East Side Boyz Featuring Ying Yang Twins          | 2003-05-03 |  3338 |
+| 196  |                The Way You Move               |                      OutKast Featuring Sleepy Brown                      | 2003-09-27 |  3335 |
+| 197  |                About Damn Time                |                                  Lizzo                                   | 2022-04-30 |  3334 |
+| 198  |                   Stargazing                  |                               Myles Smith                                | 2024-05-25 |  3331 |
+| 199  |                    The Box                    |                               Roddy Ricch                                | 2019-12-21 |  3328 |
+| 200  |                    Mirrors                    |                            Justin Timberlake                             | 2013-03-02 |  3318 |
+| 201  |                 One More Night                |                                 Maroon 5                                 | 2012-07-07 |  3314 |
+| 201  |               She Will Be Loved               |                                 Maroon 5                                 | 2004-07-24 |  3314 |
+| 201  |                  We Are Young                 |                       fun. Featuring Janelle Monae                       | 2011-12-24 |  3314 |
 | 202  |                    Senorita                   |                      Shawn Mendes & Camila Cabello                       | 2019-07-06 |  3308 |
 | 203  |                   The Middle                  |                        Zedd, Maren Morris & Grey                         | 2018-02-10 |  3301 |
 | 204  |                      Down                     |                       Jay Sean Featuring Lil Wayne                       | 2009-07-18 |  3300 |
@@ -239,50 +239,50 @@
 | 213  |                   Paralyzer                   |                              Finger Eleven                               | 2007-06-23 |  3250 |
 | 214  |                    TiK ToK                    |                                  Ke$ha                                   | 2009-10-24 |  3242 |
 | 215  |                      Rude                     |                                  MAGIC!                                  | 2014-05-10 |  3238 |
-| 216  |              Leave The Door Open              |                 Silk Sonic (Bruno Mars & Anderson .Paak)                 | 2021-03-20 |  3235 |
-| 217  |                    Firework                   |                                Katy Perry                                | 2010-11-06 |  3233 |
-| 218  |                  I Don't Care                 |                        Ed Sheeran & Justin Bieber                        | 2019-05-25 |  3229 |
-| 219  |                     Timber                    |                         Pitbull Featuring Ke$ha                          | 2013-10-26 |  3222 |
-| 220  |                 Unforgettable                 |                    French Montana Featuring Swae Lee                     | 2017-04-29 |  3221 |
-| 221  |                   You Right                   |                          Doja Cat & The Weeknd                           | 2021-07-10 |  3218 |
-| 222  |                  Need A Favor                 |                                Jelly Roll                                | 2023-04-15 |  3217 |
-| 223  |                  Life Is Good                 |                          Future Featuring Drake                          | 2020-01-25 |  3215 |
-| 223  |            Something Just Like This           |                       The Chainsmokers & Coldplay                        | 2017-03-11 |  3215 |
-| 224  |                      Bent                     |                             matchbox twenty                              | 2000-04-29 |  3212 |
-| 225  |                    Dracula                    |                           Tame Impala & JENNIE                           | 2026-04-11 |  3211 |
-| 225  |                   Let Her Go                  |                                Passenger                                 | 2013-08-17 |  3211 |
-| 226  |                   Unwritten                   |                           Natasha Bedingfield                            | 2005-12-10 |  3210 |
-| 227  |                 Bleeding Love                 |                               Leona Lewis                                | 2008-03-01 |  3207 |
-| 227  |                   Super Bass                  |                               Nicki Minaj                                | 2011-05-14 |  3207 |
-| 228  |               Paint The Town Red              |                                 Doja Cat                                 | 2023-08-19 |  3202 |
-| 229  |                   One Dance                   |                      Drake Featuring WizKid & Kyla                       | 2016-04-23 |  3193 |
-| 230  |                 Feel It Still                 |                            Portugal. The Man                             | 2017-07-08 |  3184 |
-| 231  |                   1, 2 Step                   |                      Ciara Featuring Missy Elliott                       | 2004-10-30 |  3180 |
-| 232  |                    Ignition                   |                                 R. Kelly                                 | 2002-11-09 |  3177 |
-| 233  |                  Blank Space                  |                               Taylor Swift                               | 2014-11-15 |  3171 |
-| 234  |                I'm The Problem                |                              Morgan Wallen                               | 2025-02-15 |  3169 |
-| 235  |                 Super Gremlin                 |                               Kodak Black                                | 2021-11-20 |  3165 |
-| 236  |                  Gold Digger                  |                     Kanye West Featuring Jamie Foxx                      | 2005-07-30 |  3162 |
-| 237  |                     Better                    |                                  Khalid                                  | 2018-09-29 |  3160 |
-| 238  |              With Arms Wide Open              |                                  Creed                                   | 2000-05-13 |  3157 |
-| 239  |                   Disturbia                   |                                 Rihanna                                  | 2008-07-05 |  3149 |
-| 240  |                    Timeless                   |                        The Weeknd & Playboi Carti                        | 2024-10-12 |  3147 |
-| 241  |                 Santa Tell Me                 |                              Ariana Grande                               | 2014-12-13 |  3140 |
-| 242  |                I Hope You Dance               |                              Lee Ann Womack                              | 2000-05-13 |  3137 |
-| 243  |                     Panda                     |                                Desiigner                                 | 2016-03-12 |  3132 |
-| 244  |                  Risk It All                  |                                Bruno Mars                                | 2026-03-14 |  3128 |
-| 245  |                   Poker Face                  |                                Lady Gaga                                 | 2009-01-03 |  3122 |
-| 246  |                 The Way I Are                 |                     Timbaland Featuring Keri Hilson                      | 2007-06-16 |  3117 |
-| 247  |                   The Reason                  |                                Hoobastank                                | 2004-03-20 |  3114 |
-| 248  |                     Taste                     |                            Sabrina Carpenter                             | 2024-09-07 |  3111 |
-| 249  |                The Sweet Escape               |                       Gwen Stefani Featuring Akon                        | 2006-12-30 |  3098 |
-| 250  |                    Babydoll                   |                               Dominic Fike                               | 2026-02-21 |  3096 |
-| 250  |                Someone Like You               |                                  Adele                                   | 2011-03-12 |  3096 |
-| 251  |                 Feel Good Inc                 |                                 Gorillaz                                 | 2005-05-28 |  3088 |
-| 252  |                   Hot N Cold                  |                                Katy Perry                                | 2008-07-05 |  3087 |
-| 253  |              Locked Out Of Heaven             |                                Bruno Mars                                | 2012-10-20 |  3086 |
-| 254  |                    Humble.                    |                              Kendrick Lamar                              | 2017-04-22 |  3084 |
-| 255  |                     Boston                    |                               Stella Lefty                               | 2026-04-25 |  3083 |
+| 216  |                 Santa Tell Me                 |                              Ariana Grande                               | 2014-12-13 |  3236 |
+| 217  |              Leave The Door Open              |                 Silk Sonic (Bruno Mars & Anderson .Paak)                 | 2021-03-20 |  3235 |
+| 218  |                    Firework                   |                                Katy Perry                                | 2010-11-06 |  3233 |
+| 219  |                  I Don't Care                 |                        Ed Sheeran & Justin Bieber                        | 2019-05-25 |  3229 |
+| 220  |                     Timber                    |                         Pitbull Featuring Ke$ha                          | 2013-10-26 |  3222 |
+| 221  |                 Unforgettable                 |                    French Montana Featuring Swae Lee                     | 2017-04-29 |  3221 |
+| 222  |                   You Right                   |                          Doja Cat & The Weeknd                           | 2021-07-10 |  3218 |
+| 223  |                  Need A Favor                 |                                Jelly Roll                                | 2023-04-15 |  3217 |
+| 224  |                  Life Is Good                 |                          Future Featuring Drake                          | 2020-01-25 |  3215 |
+| 224  |            Something Just Like This           |                       The Chainsmokers & Coldplay                        | 2017-03-11 |  3215 |
+| 225  |                      Bent                     |                             matchbox twenty                              | 2000-04-29 |  3212 |
+| 226  |                    Dracula                    |                           Tame Impala & JENNIE                           | 2026-04-11 |  3211 |
+| 226  |                   Let Her Go                  |                                Passenger                                 | 2013-08-17 |  3211 |
+| 227  |                   Unwritten                   |                           Natasha Bedingfield                            | 2005-12-10 |  3210 |
+| 228  |                 Bleeding Love                 |                               Leona Lewis                                | 2008-03-01 |  3207 |
+| 228  |                   Super Bass                  |                               Nicki Minaj                                | 2011-05-14 |  3207 |
+| 229  |               Paint The Town Red              |                                 Doja Cat                                 | 2023-08-19 |  3202 |
+| 230  |                   One Dance                   |                      Drake Featuring WizKid & Kyla                       | 2016-04-23 |  3193 |
+| 231  |                 Feel It Still                 |                            Portugal. The Man                             | 2017-07-08 |  3184 |
+| 232  |                   1, 2 Step                   |                      Ciara Featuring Missy Elliott                       | 2004-10-30 |  3180 |
+| 233  |                    Ignition                   |                                 R. Kelly                                 | 2002-11-09 |  3177 |
+| 234  |                  Blank Space                  |                               Taylor Swift                               | 2014-11-15 |  3171 |
+| 235  |                I'm The Problem                |                              Morgan Wallen                               | 2025-02-15 |  3169 |
+| 236  |                 Super Gremlin                 |                               Kodak Black                                | 2021-11-20 |  3165 |
+| 237  |                  Gold Digger                  |                     Kanye West Featuring Jamie Foxx                      | 2005-07-30 |  3162 |
+| 238  |                     Better                    |                                  Khalid                                  | 2018-09-29 |  3160 |
+| 239  |              With Arms Wide Open              |                                  Creed                                   | 2000-05-13 |  3157 |
+| 240  |                     Boston                    |                               Stella Lefty                               | 2026-04-25 |  3154 |
+| 241  |                   Disturbia                   |                                 Rihanna                                  | 2008-07-05 |  3149 |
+| 242  |                    Timeless                   |                        The Weeknd & Playboi Carti                        | 2024-10-12 |  3147 |
+| 243  |                I Hope You Dance               |                              Lee Ann Womack                              | 2000-05-13 |  3137 |
+| 244  |                     Panda                     |                                Desiigner                                 | 2016-03-12 |  3132 |
+| 245  |                  Risk It All                  |                                Bruno Mars                                | 2026-03-14 |  3128 |
+| 246  |                   Poker Face                  |                                Lady Gaga                                 | 2009-01-03 |  3122 |
+| 247  |                 The Way I Are                 |                     Timbaland Featuring Keri Hilson                      | 2007-06-16 |  3117 |
+| 248  |                   The Reason                  |                                Hoobastank                                | 2004-03-20 |  3114 |
+| 249  |                     Taste                     |                            Sabrina Carpenter                             | 2024-09-07 |  3111 |
+| 250  |                The Sweet Escape               |                       Gwen Stefani Featuring Akon                        | 2006-12-30 |  3098 |
+| 251  |                    Babydoll                   |                               Dominic Fike                               | 2026-02-21 |  3096 |
+| 251  |                Someone Like You               |                                  Adele                                   | 2011-03-12 |  3096 |
+| 252  |                 Feel Good Inc                 |                                 Gorillaz                                 | 2005-05-28 |  3088 |
+| 253  |                   Hot N Cold                  |                                Katy Perry                                | 2008-07-05 |  3087 |
+| 254  |              Locked Out Of Heaven             |                                Bruno Mars                                | 2012-10-20 |  3086 |
+| 255  |                    Humble.                    |                              Kendrick Lamar                              | 2017-04-22 |  3084 |
 | 256  |            Sugar, We're Goin' Down            |                               Fall Out Boy                               | 2005-07-02 |  3080 |
 | 257  |                  You Found Me                 |                                 The Fray                                 | 2008-12-06 |  3075 |
 | 258  |                 That's So True                |                              Gracie Abrams                               | 2024-11-02 |  3073 |
@@ -363,6 +363,7 @@
 | 324  |                    7 Years                    |                               Lukas Graham                               | 2016-02-06 |  2835 |
 | 325  |                   Easy On Me                  |                                  Adele                                   | 2021-10-23 |  2833 |
 | 326  |                 Gives You Hell                |                         The All-American Rejects                         | 2008-11-29 |  2831 |
+| 327  |       Christmas (Baby Please Come Home)       |                               Darlene Love                               | 2018-12-29 |  2830 |
 | 327  |                     Woman                     |                                 Doja Cat                                 | 2021-07-10 |  2830 |
 | 328  |               Habits (Stay High)              |                                 Tove Lo                                  | 2014-06-14 |  2825 |
 | 329  |            Crank That (Soulja Boy)            |                            Soulja Boy Tell'em                            | 2007-07-28 |  2821 |
@@ -381,29 +382,28 @@
 | 337  |              Love Me Like You Do              |                              Ellie Goulding                              | 2015-01-24 |  2797 |
 | 337  |                Pumped Up Kicks                |                            Foster The People                             | 2011-05-14 |  2797 |
 | 338  |                     Saturn                    |                                   SZA                                    | 2024-03-09 |  2795 |
-| 339  |                     Roses                     |                                SAINt JHN                                 | 2020-04-04 |  2785 |
-| 339  |                    Vampire                    |                              Olivia Rodrigo                              | 2023-07-15 |  2785 |
-| 340  |                    Rockstar                   |                                Nickelback                                | 2006-10-14 |  2783 |
-| 340  |            What Makes You Beautiful           |                              One Direction                               | 2012-03-03 |  2783 |
-| 341  |            I Knew You Were Trouble.           |                               Taylor Swift                               | 2012-10-27 |  2780 |
-| 341  |                    SexyBack                   |                            Justin Timberlake                             | 2006-07-22 |  2780 |
-| 342  |                    Grenade                    |                                Bruno Mars                                | 2010-10-16 |  2778 |
-| 343  |              Set Fire To The Rain             |                                  Adele                                   | 2011-03-12 |  2776 |
-| 344  |                      Suge                     |                                  DaBaby                                  | 2019-04-13 |  2774 |
-| 345  |                      Ride                     |                            Twenty One Pilots                             | 2016-04-02 |  2762 |
-| 345  |                Want To Want Me                |                               Jason Derulo                               | 2015-03-28 |  2762 |
-| 346  |                   The Motto                   |                        Drake Featuring Lil Wayne                         | 2011-12-03 |  2757 |
-| 347  |           Hold On, We're Going Home           |                       Drake Featuring Majid Jordan                       | 2013-08-24 |  2756 |
-| 348  |                     Say So                    |                      Doja Cat Featuring Nicki Minaj                      | 2020-01-18 |  2755 |
-| 349  |                 Teenage Dream                 |                                Katy Perry                                | 2010-08-07 |  2754 |
-| 350  |                I Won't Give Up                |                                Jason Mraz                                | 2012-01-21 |  2752 |
-| 351  |                Titi Me Pregunto               |                                Bad Bunny                                 | 2022-05-21 |  2749 |
-| 352  |               What Do You Mean?               |                              Justin Bieber                               | 2015-09-19 |  2748 |
-| 353  |                     No Air                    |                   Jordin Sparks Duet With Chris Brown                    | 2008-01-19 |  2747 |
-| 354  |                    Payphone                   |                      Maroon 5 Featuring Wiz Khalifa                      | 2012-05-05 |  2744 |
-| 355  |                    Earrings                   |                               Malcolm Todd                               | 2026-03-14 |  2743 |
-| 355  |               Hey There Delilah               |                             Plain White T's                              | 2007-04-14 |  2743 |
-| 356  |       Christmas (Baby Please Come Home)       |                               Darlene Love                               | 2018-12-29 |  2742 |
+| 339  |                    Earrings                   |                               Malcolm Todd                               | 2026-03-14 |  2788 |
+| 340  |                     Roses                     |                                SAINt JHN                                 | 2020-04-04 |  2785 |
+| 340  |                    Vampire                    |                              Olivia Rodrigo                              | 2023-07-15 |  2785 |
+| 341  |                    Rockstar                   |                                Nickelback                                | 2006-10-14 |  2783 |
+| 341  |            What Makes You Beautiful           |                              One Direction                               | 2012-03-03 |  2783 |
+| 342  |            I Knew You Were Trouble.           |                               Taylor Swift                               | 2012-10-27 |  2780 |
+| 342  |                    SexyBack                   |                            Justin Timberlake                             | 2006-07-22 |  2780 |
+| 343  |                    Grenade                    |                                Bruno Mars                                | 2010-10-16 |  2778 |
+| 344  |              Set Fire To The Rain             |                                  Adele                                   | 2011-03-12 |  2776 |
+| 345  |                      Suge                     |                                  DaBaby                                  | 2019-04-13 |  2774 |
+| 346  |                      Ride                     |                            Twenty One Pilots                             | 2016-04-02 |  2762 |
+| 346  |                Want To Want Me                |                               Jason Derulo                               | 2015-03-28 |  2762 |
+| 347  |                   The Motto                   |                        Drake Featuring Lil Wayne                         | 2011-12-03 |  2757 |
+| 348  |           Hold On, We're Going Home           |                       Drake Featuring Majid Jordan                       | 2013-08-24 |  2756 |
+| 349  |                     Say So                    |                      Doja Cat Featuring Nicki Minaj                      | 2020-01-18 |  2755 |
+| 350  |                 Teenage Dream                 |                                Katy Perry                                | 2010-08-07 |  2754 |
+| 351  |                I Won't Give Up                |                                Jason Mraz                                | 2012-01-21 |  2752 |
+| 352  |                Titi Me Pregunto               |                                Bad Bunny                                 | 2022-05-21 |  2749 |
+| 353  |               What Do You Mean?               |                              Justin Bieber                               | 2015-09-19 |  2748 |
+| 354  |                     No Air                    |                   Jordin Sparks Duet With Chris Brown                    | 2008-01-19 |  2747 |
+| 355  |                    Payphone                   |                      Maroon 5 Featuring Wiz Khalifa                      | 2012-05-05 |  2744 |
+| 356  |               Hey There Delilah               |                             Plain White T's                              | 2007-04-14 |  2743 |
 | 357  |                      Sad!                     |                               XXXTENTACION                               | 2018-03-17 |  2740 |
 | 358  |                 Stereo Hearts                 |                  Gym Class Heroes Featuring Adam Levine                  | 2011-07-02 |  2736 |
 | 359  |                   It's Time                   |                             Imagine Dragons                              | 2012-06-23 |  2735 |
@@ -433,6 +433,7 @@
 | 376  |                      Hero                     |                             Enrique Iglesias                             | 2001-09-29 |  2697 |
 | 377  |               Forever After All               |                                Luke Combs                                | 2020-11-07 |  2695 |
 | 378  |                   Breakeven                   |                                The Script                                | 2009-12-19 |  2692 |
+| 379  |  It's Beginning To Look A Lot Like Christmas  | Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra | 2018-12-29 |  2686 |
 | 379  |                   Wild Ones                   |                          Flo Rida Featuring Sia                          | 2012-01-07 |  2686 |
 | 380  |                Dance The Night                |                                 Dua Lipa                                 | 2023-06-10 |  2679 |
 | 381  |                   Photograph                  |                                Nickelback                                | 2005-09-10 |  2673 |
@@ -453,64 +454,64 @@
 | 393  |                   Bang Bang                   |                  Jessie J, Ariana Grande & Nicki Minaj                   | 2014-08-16 |  2646 |
 | 393  |                    Picture                    |             Kid Rock Featuring Sheryl Crow Or Allison Moorer             | 2002-11-30 |  2646 |
 | 394  |               Never Be The Same               |                              Camila Cabello                              | 2017-12-30 |  2644 |
-| 395  |                    So What                    |                                   P!nk                                   | 2008-09-06 |  2639 |
-| 396  |                  Just In Case                 |                              Morgan Wallen                               | 2025-04-05 |  2637 |
-| 396  |            Like I'm Gonna Lose You            |                   Meghan Trainor Featuring John Legend                   | 2015-07-25 |  2637 |
-| 397  |                  There You Go                 |                                   P!nk                                   | 2000-03-04 |  2636 |
-| 398  |                   Lean Back                   |                               Terror Squad                               | 2004-06-26 |  2635 |
-| 399  |                      Mine                     |                                  Bazzi                                   | 2018-02-03 |  2634 |
-| 400  |                     Again                     |                              Lenny Kravitz                               | 2000-11-18 |  2632 |
-| 401  |                      Home                     |                                 Daughtry                                 | 2007-03-17 |  2630 |
-| 401  |                   In My Head                  |                               Jason Derulo                               | 2009-12-26 |  2630 |
-| 401  |                   Intentions                  |                      Justin Bieber Featuring Quavo                       | 2020-02-22 |  2630 |
-| 402  |                    Get Busy                   |                                Sean Paul                                 | 2003-02-22 |  2629 |
-| 403  |                  Complicated                  |                              Avril Lavigne                               | 2002-06-01 |  2626 |
-| 404  |                    Drive By                   |                                  Train                                   | 2012-01-28 |  2624 |
-| 404  |             Drop It Like It's Hot             |                      Snoop Dogg Featuring Pharrell                       | 2004-10-02 |  2624 |
-| 405  |                  Right Thurr                  |                                  Chingy                                  | 2003-05-17 |  2622 |
-| 406  |                      OMG                      |                        Usher Featuring will.i.am                         | 2010-04-17 |  2620 |
-| 407  |              Empire State Of Mind             |                           Jay-Z + Alicia Keys                            | 2009-09-26 |  2619 |
-| 407  |                      Stay                     |                       Rihanna Featuring Mikky Ekko                       | 2013-02-23 |  2619 |
-| 408  |                Story Of My Life               |                              One Direction                               | 2013-11-16 |  2618 |
-| 409  |                Hot Girl Bummer                |                                blackbear                                 | 2019-09-28 |  2609 |
-| 410  |                      Burn                     |                                  Usher                                   | 2004-03-13 |  2608 |
-| 411  |                  Temperature                  |                                Sean Paul                                 | 2006-01-21 |  2607 |
-| 412  |                   Drift Away                  |                    Uncle Kracker Featuring Dobie Gray                    | 2003-03-29 |  2606 |
-| 413  |  It's Beginning To Look A Lot Like Christmas  | Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra | 2018-12-29 |  2605 |
-| 414  |                 Hollaback Girl                |                               Gwen Stefani                               | 2005-04-02 |  2603 |
-| 414  |                     Replay                    |                                   Iyaz                                   | 2009-09-05 |  2603 |
-| 415  |                   Good News                   |                                Shaboozey                                 | 2024-11-30 |  2601 |
-| 416  |                    Peaches                    |              Justin Bieber Featuring Daniel Caesar & Giveon              | 2021-04-03 |  2595 |
-| 416  |                    Umbrella                   |                         Rihanna Featuring Jay-Z                          | 2007-04-28 |  2595 |
-| 417  |               Why Don't You & I               |               Santana Featuring Alex Band Or Chad Kroeger                | 2003-07-26 |  2594 |
-| 418  |                   Like That                   |                  Future, Metro Boomin & Kendrick Lamar                   | 2024-04-06 |  2592 |
-| 419  |                   Telephone                   |                       Lady Gaga Featuring Beyonce                        | 2009-12-12 |  2591 |
-| 420  |                  Freek-A-Leek                 |                               Petey Pablo                                | 2004-01-03 |  2588 |
-| 421  |              Everything I Wanted              |                              Billie Eilish                               | 2019-11-23 |  2586 |
-| 421  |                Lips Of An Angel               |                                  Hinder                                  | 2006-07-29 |  2586 |
-| 421  |                      Team                     |                                  Lorde                                   | 2013-10-12 |  2586 |
-| 422  |                Sweet But Psycho               |                                 Ava Max                                  | 2018-12-29 |  2585 |
-| 423  |                    Dilemma                    |                      Nelly Featuring Kelly Rowland                       | 2002-07-13 |  2581 |
-| 423  |                Ni**as in Paris                |                             Jay Z Kanye West                             | 2011-08-27 |  2581 |
-| 424  |                   Move Along                  |                         The All-American Rejects                         | 2006-02-11 |  2578 |
-| 425  |                   In Da Club                  |                                 50 Cent                                  | 2003-01-11 |  2577 |
-| 425  |                   Suga Suga                   |                      Baby Bash Featuring Frankie J                       | 2003-08-23 |  2577 |
-| 426  |              Laugh Now Cry Later              |                         Drake Featuring Lil Durk                         | 2020-08-29 |  2574 |
-| 427  |                 Second Chance                 |                                Shinedown                                 | 2008-12-13 |  2568 |
-| 428  |                   Am I Wrong                  |                               Nico & Vinz                                | 2014-05-03 |  2564 |
-| 429  |                    Jumpman                    |                              Drake & Future                              | 2015-10-10 |  2563 |
-| 429  |                 Knock You Down                |                 Keri Hilson Featuring Kanye West & Ne-Yo                 | 2009-04-11 |  2563 |
-| 430  |                  Without You                  |                              The Kid LAROI                               | 2020-12-19 |  2562 |
-| 431  |              Party In The U.S.A.              |                               Miley Cyrus                                | 2009-08-29 |  2561 |
-| 432  |                Bring Me To Life               |                     Evanescence Featuring Paul McCoy                     | 2003-03-15 |  2557 |
-| 433  |                   Heartless                   |                                Kanye West                                | 2008-11-22 |  2556 |
-| 434  |  It's Beginning To Look A Lot Like Christmas  |                              Michael Buble                               | 2011-12-17 |  2553 |
-| 435  |                  10,000 Hours                 |                        Dan + Shay & Justin Bieber                        | 2019-10-19 |  2552 |
-| 435  |                  First Class                  |                               Jack Harlow                                | 2022-04-23 |  2552 |
-| 436  |                   Positions                   |                              Ariana Grande                               | 2020-11-07 |  2549 |
-| 437  |                 Irreplaceable                 |                                 Beyonce                                  | 2006-11-04 |  2548 |
-| 437  |                   Take Care                   |                         Drake Featuring Rihanna                          | 2011-12-03 |  2548 |
-| 438  |             White Christmas (1947)            | Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra  | 2018-12-29 |  2547 |
+| 395  |  It's Beginning To Look A Lot Like Christmas  |                              Michael Buble                               | 2011-12-17 |  2640 |
+| 396  |                    So What                    |                                   P!nk                                   | 2008-09-06 |  2639 |
+| 397  |                  Just In Case                 |                              Morgan Wallen                               | 2025-04-05 |  2637 |
+| 397  |            Like I'm Gonna Lose You            |                   Meghan Trainor Featuring John Legend                   | 2015-07-25 |  2637 |
+| 398  |                  There You Go                 |                                   P!nk                                   | 2000-03-04 |  2636 |
+| 399  |                   Lean Back                   |                               Terror Squad                               | 2004-06-26 |  2635 |
+| 400  |                      Mine                     |                                  Bazzi                                   | 2018-02-03 |  2634 |
+| 401  |                     Again                     |                              Lenny Kravitz                               | 2000-11-18 |  2632 |
+| 402  |             White Christmas (1947)            | Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra  | 2018-12-29 |  2631 |
+| 403  |                      Home                     |                                 Daughtry                                 | 2007-03-17 |  2630 |
+| 403  |                   In My Head                  |                               Jason Derulo                               | 2009-12-26 |  2630 |
+| 403  |                   Intentions                  |                      Justin Bieber Featuring Quavo                       | 2020-02-22 |  2630 |
+| 404  |                    Get Busy                   |                                Sean Paul                                 | 2003-02-22 |  2629 |
+| 405  |                  Complicated                  |                              Avril Lavigne                               | 2002-06-01 |  2626 |
+| 406  |                    Drive By                   |                                  Train                                   | 2012-01-28 |  2624 |
+| 406  |             Drop It Like It's Hot             |                      Snoop Dogg Featuring Pharrell                       | 2004-10-02 |  2624 |
+| 407  |                  Right Thurr                  |                                  Chingy                                  | 2003-05-17 |  2622 |
+| 408  |                      OMG                      |                        Usher Featuring will.i.am                         | 2010-04-17 |  2620 |
+| 409  |              Empire State Of Mind             |                           Jay-Z + Alicia Keys                            | 2009-09-26 |  2619 |
+| 409  |                      Stay                     |                       Rihanna Featuring Mikky Ekko                       | 2013-02-23 |  2619 |
+| 410  |                Story Of My Life               |                              One Direction                               | 2013-11-16 |  2618 |
+| 411  |                Hot Girl Bummer                |                                blackbear                                 | 2019-09-28 |  2609 |
+| 412  |                      Burn                     |                                  Usher                                   | 2004-03-13 |  2608 |
+| 413  |                  Temperature                  |                                Sean Paul                                 | 2006-01-21 |  2607 |
+| 414  |                   Drift Away                  |                    Uncle Kracker Featuring Dobie Gray                    | 2003-03-29 |  2606 |
+| 415  |                 Hollaback Girl                |                               Gwen Stefani                               | 2005-04-02 |  2603 |
+| 415  |                     Replay                    |                                   Iyaz                                   | 2009-09-05 |  2603 |
+| 416  |                   Good News                   |                                Shaboozey                                 | 2024-11-30 |  2601 |
+| 417  |                    Peaches                    |              Justin Bieber Featuring Daniel Caesar & Giveon              | 2021-04-03 |  2595 |
+| 417  |                    Umbrella                   |                         Rihanna Featuring Jay-Z                          | 2007-04-28 |  2595 |
+| 418  |               Why Don't You & I               |               Santana Featuring Alex Band Or Chad Kroeger                | 2003-07-26 |  2594 |
+| 419  |                   Like That                   |                  Future, Metro Boomin & Kendrick Lamar                   | 2024-04-06 |  2592 |
+| 420  |                   Telephone                   |                       Lady Gaga Featuring Beyonce                        | 2009-12-12 |  2591 |
+| 421  |                  Freek-A-Leek                 |                               Petey Pablo                                | 2004-01-03 |  2588 |
+| 422  |              Everything I Wanted              |                              Billie Eilish                               | 2019-11-23 |  2586 |
+| 422  |                Lips Of An Angel               |                                  Hinder                                  | 2006-07-29 |  2586 |
+| 422  |                      Team                     |                                  Lorde                                   | 2013-10-12 |  2586 |
+| 423  |                Sweet But Psycho               |                                 Ava Max                                  | 2018-12-29 |  2585 |
+| 424  |                    Dilemma                    |                      Nelly Featuring Kelly Rowland                       | 2002-07-13 |  2581 |
+| 424  |                Ni**as in Paris                |                             Jay Z Kanye West                             | 2011-08-27 |  2581 |
+| 425  |                   Move Along                  |                         The All-American Rejects                         | 2006-02-11 |  2578 |
+| 426  |                   In Da Club                  |                                 50 Cent                                  | 2003-01-11 |  2577 |
+| 426  |                   Suga Suga                   |                      Baby Bash Featuring Frankie J                       | 2003-08-23 |  2577 |
+| 427  |              Laugh Now Cry Later              |                         Drake Featuring Lil Durk                         | 2020-08-29 |  2574 |
+| 428  |                 Second Chance                 |                                Shinedown                                 | 2008-12-13 |  2568 |
+| 429  |                   Am I Wrong                  |                               Nico & Vinz                                | 2014-05-03 |  2564 |
+| 430  |                    Jumpman                    |                              Drake & Future                              | 2015-10-10 |  2563 |
+| 430  |                 Knock You Down                |                 Keri Hilson Featuring Kanye West & Ne-Yo                 | 2009-04-11 |  2563 |
+| 431  |                  Without You                  |                              The Kid LAROI                               | 2020-12-19 |  2562 |
+| 432  |              Party In The U.S.A.              |                               Miley Cyrus                                | 2009-08-29 |  2561 |
+| 433  |                Bring Me To Life               |                     Evanescence Featuring Paul McCoy                     | 2003-03-15 |  2557 |
+| 434  |                   Heartless                   |                                Kanye West                                | 2008-11-22 |  2556 |
+| 435  |         Rudolph The Red-Nosed Reindeer        |                        Gene Autry & The Pinafores                        | 2018-12-15 |  2555 |
+| 436  |                  10,000 Hours                 |                        Dan + Shay & Justin Bieber                        | 2019-10-19 |  2552 |
+| 436  |                  First Class                  |                               Jack Harlow                                | 2022-04-23 |  2552 |
+| 437  |                   Positions                   |                              Ariana Grande                               | 2020-11-07 |  2549 |
+| 438  |                 Irreplaceable                 |                                 Beyonce                                  | 2006-11-04 |  2548 |
+| 438  |                   Take Care                   |                         Drake Featuring Rihanna                          | 2011-12-03 |  2548 |
 | 439  |                    Dynamite                   |                                   BTS                                    | 2020-09-05 |  2544 |
 | 440  |                     Panini                    |                                Lil Nas X                                 | 2019-07-06 |  2543 |
 | 440  |                      Stay                     |                           Zedd & Alessia Cara                            | 2017-03-18 |  2543 |
@@ -549,50 +550,50 @@
 | 464  |             Just Can't Get Enough             |                           The Black Eyed Peas                            | 2011-03-05 |  2480 |
 | 464  |              What Was I Made For?             |                              Billie Eilish                               | 2023-07-29 |  2480 |
 | 465  |                    With You                   |                               Chris Brown                                | 2007-12-15 |  2477 |
-| 466  |         Rudolph The Red-Nosed Reindeer        |                        Gene Autry & The Pinafores                        | 2018-12-15 |  2476 |
-| 467  |            The Kind Of Love We Make           |                                Luke Combs                                | 2022-07-02 |  2474 |
-| 468  |                   Headstrong                  |                                  Trapt                                   | 2003-04-05 |  2471 |
-| 469  |                  Without You                  |                       David Guetta Featuring Usher                       | 2011-09-17 |  2470 |
-| 470  |                   Centuries                   |                               Fall Out Boy                               | 2014-09-27 |  2467 |
-| 470  |              Haven't Met You Yet              |                              Michael Buble                               | 2009-09-19 |  2467 |
-| 471  |                    Deja Vu                    |                              Olivia Rodrigo                              | 2021-04-17 |  2466 |
-| 471  |             Pocketful Of Sunshine             |                           Natasha Bedingfield                            | 2008-02-09 |  2466 |
-| 471  |               Young, Wild & Free              |              Snoop Dogg & Wiz Khalifa Featuring Bruno Mars               | 2011-10-29 |  2466 |
-| 472  |                Blueberry Faygo                |                                Lil Mosey                                 | 2020-02-22 |  2465 |
-| 472  |                Raise Your Glass               |                                   P!nk                                   | 2010-10-23 |  2465 |
-| 472  |                  The Monster                  |                         Eminem Featuring Rihanna                         | 2013-11-16 |  2465 |
-| 473  |      Cups (Pitch Perfect's When I'm Gone)     |                              Anna Kendrick                               | 2013-01-12 |  2460 |
-| 474  |              Shake Ya Tailfeather             |                       Nelly, P. Diddy & Murphy Lee                       | 2003-06-28 |  2458 |
-| 475  |            Hit 'Em Up Style (Oops!)           |                               Blu Cantrell                               | 2001-05-05 |  2457 |
-| 476  |                     Mercy                     |                 Kanye West, Big Sean, Pusha T, 2 Chainz                  | 2012-04-21 |  2456 |
-| 477  |                     Damn!                     |                      YoungBloodZ Featuring Lil Jon                       | 2003-08-09 |  2452 |
-| 478  |                  Say It Right                 |                              Nelly Furtado                               | 2006-11-25 |  2447 |
-| 479  |                     Loyal                     |  Chris Brown Featuring Lil Wayne & French Montana Or Too $hort Or Tyga   | 2014-02-01 |  2446 |
-| 480  |                    Sunroof                    |                            Nicky Youre & dazy                            | 2022-06-11 |  2443 |
-| 481  |       Case Of The Ex (Whatcha Gonna Do)       |                                   Mya                                    | 2000-08-19 |  2441 |
-| 481  |          Hate That I Made You Love Me         |                              Ariana Grande                               | 2026-06-13 |  2441 |
-| 482  |                   Drop Dead                   |                              Olivia Rodrigo                              | 2026-05-02 |  2439 |
-| 482  |                  Ex's & Oh's                  |                                Elle King                                 | 2015-07-25 |  2439 |
-| 483  |               I Don't Wanna Know              |                  Mario Winans Featuring Enya & P. Diddy                  | 2004-02-21 |  2438 |
-| 484  |                    Titanium                   |                        David Guetta Featuring Sia                        | 2011-08-27 |  2437 |
-| 485  |              Best Day Of My Life              |                             American Authors                             | 2013-11-30 |  2436 |
-| 485  |                 Thank U, Next                 |                              Ariana Grande                               | 2018-11-17 |  2436 |
-| 486  |                     Ridin'                    |                  Chamillionaire Featuring Krayzie Bone                   | 2006-03-04 |  2435 |
-| 487  |                   Post To Be                  |                Omarion Featuring Chris Brown & Jhene Aiko                | 2015-01-24 |  2434 |
-| 487  |                    Redbone                    |                             Childish Gambino                             | 2016-12-10 |  2434 |
-| 488  |                 Live Your Life                |                          T.I. Featuring Rihanna                          | 2008-10-11 |  2432 |
-| 489  |                    Essence                    |                  Wizkid Featuring Justin Bieber & Tems                   | 2021-07-17 |  2429 |
-| 490  |                    Lollipop                   |                     Lil Wayne Featuring Static Major                     | 2008-03-29 |  2427 |
-| 491  |                  Differences                  |                                 Ginuwine                                 | 2001-07-28 |  2424 |
-| 492  |                    My Love                    |                     Justin Timberlake Featuring T.I.                     | 2006-09-23 |  2422 |
-| 493  |               Loving Life Again               |                               Ella Langley                               | 2026-04-04 |  2421 |
-| 494  |                  Side To Side                 |                   Ariana Grande Featuring Nicki Minaj                    | 2016-09-17 |  2419 |
-| 495  |                    Our Song                   |                               Taylor Swift                               | 2007-10-13 |  2418 |
-| 496  |                      Here                     |                               Alessia Cara                               | 2015-08-22 |  2417 |
-| 496  |                 Hips Don't Lie                |                      Shakira Featuring Wyclef Jean                       | 2006-04-01 |  2417 |
-| 496  |                  Just A Dream                 |                                  Nelly                                   | 2010-09-04 |  2417 |
-| 497  |                    Buttons                    |                 The Pussycat Dolls Featuring Snoop Dogg                  | 2006-05-27 |  2414 |
-| 497  |                     Hello                     |                                  Adele                                   | 2015-11-14 |  2414 |
-| 498  |            Independent Women Part I           |                             Destiny's Child                              | 2000-09-23 |  2413 |
-| 499  |                  On The Floor                 |                     Jennifer Lopez Featuring Pitbull                     | 2011-03-12 |  2412 |
-| 500  |                     Tipsy                     |                                  J-Kwon                                  | 2004-01-17 |  2408 |
+| 466  |            The Kind Of Love We Make           |                                Luke Combs                                | 2022-07-02 |  2474 |
+| 467  |                   Headstrong                  |                                  Trapt                                   | 2003-04-05 |  2471 |
+| 468  |                  Without You                  |                       David Guetta Featuring Usher                       | 2011-09-17 |  2470 |
+| 469  |                   Centuries                   |                               Fall Out Boy                               | 2014-09-27 |  2467 |
+| 469  |              Haven't Met You Yet              |                              Michael Buble                               | 2009-09-19 |  2467 |
+| 470  |                    Deja Vu                    |                              Olivia Rodrigo                              | 2021-04-17 |  2466 |
+| 470  |             Pocketful Of Sunshine             |                           Natasha Bedingfield                            | 2008-02-09 |  2466 |
+| 470  |               Young, Wild & Free              |              Snoop Dogg & Wiz Khalifa Featuring Bruno Mars               | 2011-10-29 |  2466 |
+| 471  |                Blueberry Faygo                |                                Lil Mosey                                 | 2020-02-22 |  2465 |
+| 471  |                Raise Your Glass               |                                   P!nk                                   | 2010-10-23 |  2465 |
+| 471  |                  The Monster                  |                         Eminem Featuring Rihanna                         | 2013-11-16 |  2465 |
+| 472  |      Cups (Pitch Perfect's When I'm Gone)     |                              Anna Kendrick                               | 2013-01-12 |  2460 |
+| 473  |              Shake Ya Tailfeather             |                       Nelly, P. Diddy & Murphy Lee                       | 2003-06-28 |  2458 |
+| 474  |            Hit 'Em Up Style (Oops!)           |                               Blu Cantrell                               | 2001-05-05 |  2457 |
+| 475  |                     Mercy                     |                 Kanye West, Big Sean, Pusha T, 2 Chainz                  | 2012-04-21 |  2456 |
+| 476  |                     Damn!                     |                      YoungBloodZ Featuring Lil Jon                       | 2003-08-09 |  2452 |
+| 477  |                  Say It Right                 |                              Nelly Furtado                               | 2006-11-25 |  2447 |
+| 478  |                     Loyal                     |  Chris Brown Featuring Lil Wayne & French Montana Or Too $hort Or Tyga   | 2014-02-01 |  2446 |
+| 479  |                    Sunroof                    |                            Nicky Youre & dazy                            | 2022-06-11 |  2443 |
+| 480  |       Case Of The Ex (Whatcha Gonna Do)       |                                   Mya                                    | 2000-08-19 |  2441 |
+| 480  |          Hate That I Made You Love Me         |                              Ariana Grande                               | 2026-06-13 |  2441 |
+| 481  |                   Drop Dead                   |                              Olivia Rodrigo                              | 2026-05-02 |  2439 |
+| 481  |                  Ex's & Oh's                  |                                Elle King                                 | 2015-07-25 |  2439 |
+| 482  |               I Don't Wanna Know              |                  Mario Winans Featuring Enya & P. Diddy                  | 2004-02-21 |  2438 |
+| 483  |                    Titanium                   |                        David Guetta Featuring Sia                        | 2011-08-27 |  2437 |
+| 484  |              Best Day Of My Life              |                             American Authors                             | 2013-11-30 |  2436 |
+| 484  |                 Thank U, Next                 |                              Ariana Grande                               | 2018-11-17 |  2436 |
+| 485  |                     Ridin'                    |                  Chamillionaire Featuring Krayzie Bone                   | 2006-03-04 |  2435 |
+| 486  |                   Post To Be                  |                Omarion Featuring Chris Brown & Jhene Aiko                | 2015-01-24 |  2434 |
+| 486  |                    Redbone                    |                             Childish Gambino                             | 2016-12-10 |  2434 |
+| 487  |                 Live Your Life                |                          T.I. Featuring Rihanna                          | 2008-10-11 |  2432 |
+| 488  |                    Essence                    |                  Wizkid Featuring Justin Bieber & Tems                   | 2021-07-17 |  2429 |
+| 489  |                    Lollipop                   |                     Lil Wayne Featuring Static Major                     | 2008-03-29 |  2427 |
+| 490  |                  Differences                  |                                 Ginuwine                                 | 2001-07-28 |  2424 |
+| 491  |                    My Love                    |                     Justin Timberlake Featuring T.I.                     | 2006-09-23 |  2422 |
+| 492  |               Loving Life Again               |                               Ella Langley                               | 2026-04-04 |  2421 |
+| 493  |                  Side To Side                 |                   Ariana Grande Featuring Nicki Minaj                    | 2016-09-17 |  2419 |
+| 494  |                    Our Song                   |                               Taylor Swift                               | 2007-10-13 |  2418 |
+| 495  |                      Here                     |                               Alessia Cara                               | 2015-08-22 |  2417 |
+| 495  |                 Hips Don't Lie                |                      Shakira Featuring Wyclef Jean                       | 2006-04-01 |  2417 |
+| 495  |                  Just A Dream                 |                                  Nelly                                   | 2010-09-04 |  2417 |
+| 496  |                    Buttons                    |                 The Pussycat Dolls Featuring Snoop Dogg                  | 2006-05-27 |  2414 |
+| 496  |                     Hello                     |                                  Adele                                   | 2015-11-14 |  2414 |
+| 497  |            Independent Women Part I           |                             Destiny's Child                              | 2000-09-23 |  2413 |
+| 498  |                  On The Floor                 |                     Jennifer Lopez Featuring Pitbull                     | 2011-03-12 |  2412 |
+| 499  |                     Tipsy                     |                                  J-Kwon                                  | 2004-01-17 |  2408 |
+| 500  |                California Gurls               |                     Katy Perry Featuring Snoop Dogg                      | 2010-05-29 |  2403 |
